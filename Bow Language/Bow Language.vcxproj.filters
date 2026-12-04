@@ -36,6 +36,9 @@
     <ClCompile Include="src\semantic_analyzer.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="src\compiler_driver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\ast.h">
@@ -62,8 +65,11 @@
     <ClInclude Include="src\token.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="src\compiler_driver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <Text Include="src\test.txt" />
+    <Text Include="src\test.bow" />
   </ItemGroup>
 </Project>

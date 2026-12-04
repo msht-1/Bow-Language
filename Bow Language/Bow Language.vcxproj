@@ -22,6 +22,7 @@
     <ClCompile Include="src\ast.cpp" />
     <ClCompile Include="src\ast_printer.cpp" />
     <ClCompile Include="src\code_generator.cpp" />
+    <ClCompile Include="src\compiler_driver.cpp" />
     <ClCompile Include="src\lexer.cpp" />
     <ClCompile Include="src\main.cpp" />
     <ClCompile Include="src\parser.cpp" />
@@ -31,6 +32,7 @@
     <ClInclude Include="src\ast.h" />
     <ClInclude Include="src\ast_printer.h" />
     <ClInclude Include="src\code_generator.h" />
+    <ClInclude Include="src\compiler_driver.h" />
     <ClInclude Include="src\file.h" />
     <ClInclude Include="src\lexer.h" />
     <ClInclude Include="src\parser.h" />
@@ -38,7 +40,7 @@
     <ClInclude Include="src\token.h" />
   </ItemGroup>
   <ItemGroup>
-    <Text Include="src\test.txt" />
+    <Text Include="src\test.bow" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>

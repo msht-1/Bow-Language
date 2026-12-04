@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Bow Language/Bow Language.vcxproj" />
+  <Project Path="Bow Language/Bow Language.vcxproj" Id="12978c90-cb26-4432-84c1-47b73cced3d0" />
 </Solution>
